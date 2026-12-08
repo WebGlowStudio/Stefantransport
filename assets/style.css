@@ -263,3 +263,5 @@ textarea.inp{min-height:96px;resize:vertical}
 .hero-fig::before,.fig::before{display:none}
 .badge{right:14px;bottom:16px}
 @media (max-width:620px){.badge{right:12px;bottom:14px}}
+.badge{right:auto;left:14px;bottom:16px;border-left:0;border-right:3px solid var(--au)}
+@media (max-width:620px){.badge{right:auto;left:12px;bottom:14px}}
